@@ -1,0 +1,9 @@
+node_modules/
+dist/
+.env
+.env.local
+productivity-suite.zip
+.DS_Store
+/.vscode/
+npm-debug.log*
+package-lock.json

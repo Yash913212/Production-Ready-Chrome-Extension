@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Productivity Suite Options</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="options-page">
+    <main class="card wide">
+      <h1>Blocklist Settings</h1>
+      <p>Hostnames are synced across your browsers with storage.sync.</p>
+
+      <section class="row">
+        <input data-testid="block-hostname-input" id="block-hostname-input" type="text" placeholder="evil-corp.com" />
+        <button data-testid="add-block-btn" id="add-block-btn">Add Hostname</button>
+      </section>
+
+      <section>
+        <h2>Blocked Sites</h2>
+        <div class="list" data-testid="blocked-sites-list" id="blocked-sites-list"></div>
+      </section>
+
+      <section>
+        <button data-testid="export-data-btn" id="export-data-btn">Export All Data</button>
+      </section>
+    </main>
+
+    <script src="options.js" type="module"></script>
+  </body>
+</html>

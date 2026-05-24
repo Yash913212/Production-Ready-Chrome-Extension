@@ -1,0 +1,16 @@
+{
+  "name": "productivity-suite-extension",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Production-ready Chrome Extension using Manifest V3.",
+  "scripts": {
+    "build": "webpack --mode production",
+    "dev": "webpack --mode development --watch",
+    "clean": "rm -rf dist/*"
+  },
+  "devDependencies": {
+    "copy-webpack-plugin": "^12.0.2",
+    "webpack": "^5.102.1",
+    "webpack-cli": "^5.1.4"
+  }
+}
